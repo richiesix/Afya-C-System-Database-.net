@@ -1,0 +1,694 @@
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\appsettings.Development.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\appsettings.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.staticwebassets.endpoints.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.exe
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.deps.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.runtimeconfig.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.pdb
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Azure.Core.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Azure.Identity.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\BCrypt.Net-Next.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Humanizer.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Mono.TextTemplating.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.ClientModel.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.CodeDom.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.Convention.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.Hosting.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.Runtime.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.TypedParts.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Drawing.Common.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Memory.Data.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Runtime.Caching.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Security.Permissions.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Windows.Extensions.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Application.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Domain.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Infrastructure.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Application.pdb
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Infrastructure.pdb
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Domain.pdb
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.csproj.AssemblyReference.cache
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.GeneratedMSBuildEditorConfig.editorconfig
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.AssemblyInfoInputs.cache
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.AssemblyInfo.cs
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.csproj.CoreCompileInputs.cache
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.MvcApplicationPartsAssemblyInfo.cs
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.MvcApplicationPartsAssemblyInfo.cache
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\scopedcss\bundle\PharmacyPOS.API.styles.css
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.build.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.development.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\Pharmacy.4F208B4B.Up2Date
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\refint\PharmacyPOS.API.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.pdb
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.genruntimeconfig.cache
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\ref\PharmacyPOS.API.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\appsettings.Development.json
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\appsettings.json
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.staticwebassets.endpoints.json
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.exe
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.deps.json
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.runtimeconfig.json
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.pdb
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Azure.Core.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Azure.Identity.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\BCrypt.Net-Next.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Humanizer.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Mono.TextTemplating.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.ClientModel.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.CodeDom.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.Convention.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.Hosting.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.Runtime.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.TypedParts.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Drawing.Common.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Memory.Data.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Runtime.Caching.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Security.Permissions.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Windows.Extensions.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Application.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Domain.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Infrastructure.dll
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Application.pdb
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Infrastructure.pdb
+F:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Domain.pdb
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.csproj.AssemblyReference.cache
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rpswa.dswa.cache.json
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.GeneratedMSBuildEditorConfig.editorconfig
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.AssemblyInfoInputs.cache
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.AssemblyInfo.cs
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.csproj.CoreCompileInputs.cache
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.MvcApplicationPartsAssemblyInfo.cs
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.MvcApplicationPartsAssemblyInfo.cache
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rjimswa.dswa.cache.json
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\scopedcss\bundle\PharmacyPOS.API.styles.css
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.build.json
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.build.json.cache
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.development.json
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\Pharmacy.4F208B4B.Up2Date
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.dll
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\refint\PharmacyPOS.API.dll
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.pdb
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.genruntimeconfig.cache
+F:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\ref\PharmacyPOS.API.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\appsettings.Development.json
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\appsettings.json
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\appsettings.Production.json
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.staticwebassets.endpoints.json
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.exe
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.deps.json
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.runtimeconfig.json
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.pdb
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Azure.Core.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Azure.Identity.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\BCrypt.Net-Next.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Humanizer.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Mono.TextTemplating.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.ClientModel.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.CodeDom.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.Convention.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.Hosting.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.Runtime.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.TypedParts.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Drawing.Common.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Memory.Data.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Runtime.Caching.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Security.Permissions.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Windows.Extensions.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Application.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Domain.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Infrastructure.dll
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Application.pdb
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Infrastructure.pdb
+G:\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Domain.pdb
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.csproj.AssemblyReference.cache
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rpswa.dswa.cache.json
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.GeneratedMSBuildEditorConfig.editorconfig
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.AssemblyInfoInputs.cache
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.AssemblyInfo.cs
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.csproj.CoreCompileInputs.cache
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.MvcApplicationPartsAssemblyInfo.cs
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.MvcApplicationPartsAssemblyInfo.cache
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rjimswa.dswa.cache.json
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\scopedcss\bundle\PharmacyPOS.API.styles.css
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.build.json
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.build.json.cache
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.development.json
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\Pharmacy.4F208B4B.Up2Date
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.dll
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\refint\PharmacyPOS.API.dll
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.pdb
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.genruntimeconfig.cache
+G:\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\ref\PharmacyPOS.API.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\appsettings.Development.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\appsettings.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\appsettings.Production.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.staticwebassets.endpoints.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.exe
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.deps.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.runtimeconfig.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.API.pdb
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Azure.Core.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Azure.Identity.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\BCrypt.Net-Next.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Humanizer.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.OpenApi.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Mono.TextTemplating.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.ClientModel.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.CodeDom.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.Convention.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.Hosting.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.Runtime.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Composition.TypedParts.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Drawing.Common.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Memory.Data.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Runtime.Caching.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Security.Permissions.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\System.Windows.Extensions.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Application.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Domain.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Infrastructure.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Application.pdb
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Infrastructure.pdb
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\bin\Debug\net9.0\PharmacyPOS.Domain.pdb
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.csproj.AssemblyReference.cache
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rpswa.dswa.cache.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.GeneratedMSBuildEditorConfig.editorconfig
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.AssemblyInfoInputs.cache
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.AssemblyInfo.cs
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.csproj.CoreCompileInputs.cache
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.MvcApplicationPartsAssemblyInfo.cs
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.MvcApplicationPartsAssemblyInfo.cache
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rjimswa.dswa.cache.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\scopedcss\bundle\PharmacyPOS.API.styles.css
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.build.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.build.json.cache
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.development.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\Pharmacy.4F208B4B.Up2Date
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\refint\PharmacyPOS.API.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.pdb
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\PharmacyPOS.API.genruntimeconfig.cache
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.API\obj\Debug\net9.0\ref\PharmacyPOS.API.dll

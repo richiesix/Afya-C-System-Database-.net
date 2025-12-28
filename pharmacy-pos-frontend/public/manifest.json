@@ -1,0 +1,69 @@
+{
+  "short_name": "Afya Club POS",
+  "name": "Afya Club POS Management System",
+  "description": "Complete Afya Club management system with inventory, sales, and reporting",
+  "icons": [
+    {
+      "src": "AFYAC sysstem database.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1e3a8a",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["business", "productivity", "health"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "View system dashboard",
+      "url": "/dashboard",
+      "icons": [
+        {
+          "src": "AFYAC sysstem database.ico",
+          "sizes": "32x32"
+        }
+      ]
+    },
+    {
+      "name": "Sales",
+      "short_name": "Sales",
+      "description": "Manage sales",
+      "url": "/sales",
+      "icons": [
+        {
+          "src": "AFYAC sysstem database.ico",
+          "sizes": "32x32"
+        }
+      ]
+    },
+    {
+      "name": "Inventory",
+      "short_name": "Inventory",
+      "description": "Manage inventory",
+      "url": "/inventory",
+      "icons": [
+        {
+          "src": "AFYAC sysstem database.ico",
+          "sizes": "32x32"
+        }
+      ]
+    }
+  ]
+}

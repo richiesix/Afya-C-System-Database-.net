@@ -1,0 +1,64 @@
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.csproj.AssemblyReference.cache
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.AssemblyInfoInputs.cache
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.AssemblyInfo.cs
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.csproj.CoreCompileInputs.cache
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Application.deps.json
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Application.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Application.pdb
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Domain.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Domain.pdb
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\Pharmacy.D7447212.Up2Date
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\refint\PharmacyPOS.Application.dll
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.pdb
+E:\WebSite Skeleton\Tailoring Full\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\ref\PharmacyPOS.Application.dll
+F:\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Application.deps.json
+F:\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Application.dll
+F:\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Application.pdb
+F:\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Domain.dll
+F:\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Domain.pdb
+F:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.csproj.AssemblyReference.cache
+F:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.AssemblyInfoInputs.cache
+F:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.AssemblyInfo.cs
+F:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.csproj.CoreCompileInputs.cache
+F:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\Pharmacy.D7447212.Up2Date
+F:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.dll
+F:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\refint\PharmacyPOS.Application.dll
+F:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.pdb
+F:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\ref\PharmacyPOS.Application.dll
+G:\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Application.deps.json
+G:\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Application.dll
+G:\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Application.pdb
+G:\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Domain.dll
+G:\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Infrastructure.dll
+G:\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Domain.pdb
+G:\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Infrastructure.pdb
+G:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.csproj.AssemblyReference.cache
+G:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.GeneratedMSBuildEditorConfig.editorconfig
+G:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.AssemblyInfoInputs.cache
+G:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.AssemblyInfo.cs
+G:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.csproj.CoreCompileInputs.cache
+G:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\Pharmacy.D7447212.Up2Date
+G:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.dll
+G:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\refint\PharmacyPOS.Application.dll
+G:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.pdb
+G:\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\ref\PharmacyPOS.Application.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Application.deps.json
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Application.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Application.pdb
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Domain.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Infrastructure.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Domain.pdb
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\bin\Debug\net9.0\PharmacyPOS.Infrastructure.pdb
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.csproj.AssemblyReference.cache
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.GeneratedMSBuildEditorConfig.editorconfig
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.AssemblyInfoInputs.cache
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.AssemblyInfo.cs
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.csproj.CoreCompileInputs.cache
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\Pharmacy.D7447212.Up2Date
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\refint\PharmacyPOS.Application.dll
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\PharmacyPOS.Application.pdb
+G:\Private\Application Database\Afya C System Database\PharmacyPOS.Application\obj\Debug\net9.0\ref\PharmacyPOS.Application.dll
